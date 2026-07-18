@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Michelle Medina</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 20px;
+        }
+
+        .header {
+            grid-column: span 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(90deg, #5b88bd, #85c7f2);
+            color: black;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .header h1, .header h2 {
+            margin: 0;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+
+        .sidebar, .main-content {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar > section, 
+        .main-content .section {
+            border: 2px solid #85c7f2;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .sidebar > section, 
+        .main-content .section {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar > section:hover, 
+        .main-content .section:hover {
+            background-color: #799bbd;
+            border-color: #5b88bd;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        ul li:hover {
+            background-color: #799bbd;
+            color: white;
+            padding-left: 15px;
+            border-radius: 8px;
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .main-content .section {
+            margin-bottom: 20px;
+        }
+
+        .main-content .section h2 {
+            color: #5b88bd;
+            display: flex;
+            align-items: center;
+        }
+
+        .main-content .section h2 i {
+            margin-right: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #4a0314;
+        }
+
+        a {
+            color: #4a0314;
+            text-decoration: none;
+            transition: color 0.3s ease-in-out;
+        }
+
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+
+        .back-to-top {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            background-color: #5b88bd;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            z-index: 1000;
+        }
+
+        .back-to-top:hover {
+            background-color: #3b5e82;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div>
+                <h1>Michelle Medina</h1>
+                <h2>Website Designer</h2>
+            </div>
+            <img src="../IMAGE/2x2 PHOTO.jpg" class="profile-pic">
+        </header>
+
+        <aside class="sidebar">
+            <section>
+                <h2><i class="fas fa-phone-alt"></i> Contact</h2>
+                <ul>
+                    <li><strong>Phone:</strong> 0963-728-7839</li>
+                    <li><strong>Email:</strong> <a href="mailto:mchllmdn05@gmail.com">mchllmdn05@gmail.com</a></li>
+                    <li><strong>Facebook:</strong> <a href="https://www.facebook.com/share/19nvBEZtsN/">Check out Facebook</a></li>
+                    <li><strong>Address:</strong> <a href="https://maps.app.goo.gl/77ra5pRwLFarmbYd8">037 Purok 2 Barangay Cafe Concepcion, Tarlac</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2><i class="fas fa-cogs"></i> Skills</h2>
+                <ul>
+                    <li>Communication</li>
+                    <li>Leadership</li>
+                    <li>Collaboration</li>
+                    <li>Time Management</li>
+                    <li>Adaptability</li>
+                    <li>Problem-Solving</li>
+                </ul>
+            </section>
+            <section>
+                <h2><i class="fas fa-language"></i> Languages</h2>
+                <ul>
+                    <li>English</li>
+                    <li>Filipino</li>
+                </ul>
+            </section>
+        </aside>
+
+        <div class="main-content">
+            <section class="section">
+                <h2><i class="fas fa-briefcase"></i> Experience</h2>
+                <h3>Sorriso Restaurant and Pizzeria | 2021-Present</h3>
+                <p><strong>Head Waitress</strong></p>
+                <p>
+                    Working in a very busy Italian restaurant for 3 years, catering to a wide set of customers, 
+                    mostly foreigners. Provided excellent customer service, coordinated to take orders, handle 
+                    payments, and create an exceptional dining experience. Collaborated with kitchen staff to 
+                    ensure timely and proper delivery of food. Developed strong communication skills, especially 
+                    with international customers, and improved multitasking in a fast-paced environment.
+                </p>
+            </section>
+
+            <section class="section">
+                <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                <ul>
+                    <li>
+                        <strong>2022-Present:</strong> Systems Plus College Foundation<br>
+                        Bachelor of Science in Information Technology, Specialization in Network Administration
+                    </li>
+                    <li>
+                        <strong>2021-2022:</strong> Bestlink College of the Philippines<br>
+                    </li>
+                    <li>
+                        <strong>2019-2021:</strong> La Consolacion College - Caloocan<br>
+                        Senior High School (Grade 11 and Grade 12)
+                    </li>
+                    <li>
+                        <strong>2015-2019:</strong> BS Aquino National High School - Tarlac<br>
+                        Secondary Education (Grade 7 to Grade 10)
+                    </li>
+                    <li>
+                        <strong>2009-2015:</strong> Cafe Elementary School<br>
+                        Primary Education (Grade 1 to Grade 6)
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2><i class="fas fa-users"></i> Reference</h2>
+                <ul>
+                    <li><strong>Name:</strong> Lina Intrigila</li>
+                    <li><strong>Position:</strong> Manager, Sorriso Restaurant and Pizzeria</li>
+                    <li><strong>Phone:</strong> 0995-186-7665</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <button class="back-to-top" onclick="scrollToTop()">Back to Top</button>
+
+    <script>
+        const backToTopButton = document.querySelector(".back-to-top");
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                backToTopButton.style.display = "block";
+            } else {
+                backToTopButton.style.display = "none";
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+    </script>
+</body>
+</html>
